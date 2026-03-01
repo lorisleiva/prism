@@ -1,3 +1,20 @@
+Hello, Lores Leiva
+Sorry for writing in your repository.
+
+I hope you are doing well.
+I’ve had a chance to review your profile, and I’m really impressed with your project.
+
+We're currently building a Web3 ecosystem that combines DeFi, NFT trading, and decentralized gaming/staking, powered by our own token with real utility.
+We’re now expanding our team and seeking visionary people — a CTO and skilled blockchain software engineers — to drive the development of our decentralized ecosystem (remote, full-time or part-time).
+Your background strongly resonates with the direction we are heading, and I believe there may be meaningful strategic alignment between us.
+Would you be open to a brief conversation about a potential CTO position?
+Please contact : tomcoumans@morpheuslab.org
+Telegram: @techhiring90
+Or please share your LinkedIn profile.
+
+Best regards,
+
+
 <p align="center">
   <img src="assets/prism-logo.webp" />
 </p>
